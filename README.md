@@ -9,6 +9,12 @@
 
 ---
 
+<p align="center">
+  <a href="https://github.com/danieljalonso?tab=followers"><img src="https://img.shields.io/github/followers/danieljalonso?label=followers&style=flat-square&color=2FBF71&labelColor=0F2A24&logo=github" alt="Followers"></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/danieljalonso?tab=repositories"><img src="https://img.shields.io/github/stars/danieljalonso?label=%E2%AD%90%20stars&style=flat-square&color=2FBF71&labelColor=0F2A24" alt="Stars"></a>
+</p>
+
 ### 🧑‍💻 `whoami`
 
 ```kotlin
