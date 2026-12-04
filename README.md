@@ -13,6 +13,8 @@
   <a href="https://github.com/danieljalonso?tab=followers"><img src="https://img.shields.io/github/followers/danieljalonso?label=followers&style=for-the-badge&color=2FBF71&labelColor=0F2A24&logo=github" alt="Followers"></a>
   &nbsp;&nbsp;&nbsp;
   <a href="https://github.com/danieljalonso?tab=repositories"><img src="https://img.shields.io/github/stars/danieljalonso?label=%E2%AD%90%20stars&style=for-the-badge&color=2FBF71&labelColor=0F2A24" alt="Stars"></a>
+  &nbsp;&nbsp;&nbsp;
+  <a href="https://www.linkedin.com/in/daniel-jim%C3%A9nez-alonso-57860330b/"><img src="https://img.shields.io/badge/LinkedIn-Daniel%20Jim%C3%A9nez-2FBF71?style=for-the-badge&labelColor=0F2A24&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
 </p>
 
 ### 🧑‍💻 `whoami`
