@@ -46,10 +46,10 @@ data class Developer(
 **🗄️ Datos y marcado**
 
 <p>
-  <img src="https://img.shields.io/badge/SQL-0F2A24?style=for-the-badge&logo=databricks&logoColor=2FBF71" alt="SQL">
-  <img src="https://img.shields.io/badge/Oracle%20Database-0F2A24?style=for-the-badge&logoColor=2FBF71" alt="Oracle Database">
-  <img src="https://img.shields.io/badge/JSON-0F2A24?style=for-the-badge&logo=json&logoColor=2FBF71" alt="JSON">
-  <img src="https://img.shields.io/badge/XML-0F2A24?style=for-the-badge&logoColor=2FBF71" alt="XML">
+  <img src="https://img.shields.io/badge/SQL-0F2A24?style=for-the-badge" alt="SQL">
+  <img src="https://img.shields.io/badge/Oracle%20Database-0F2A24?style=for-the-badge" alt="Oracle Database">
+  <img src="https://img.shields.io/badge/JSON-0F2A24?style=for-the-badge" alt="JSON">
+  <img src="https://img.shields.io/badge/XML-0F2A24?style=for-the-badge" alt="XML">
 </p>
 
 **🛠️ Herramientas**
